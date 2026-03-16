@@ -1,0 +1,9 @@
+{
+  "url": "http://wikiscrapper.test/site1",
+  "title": "Json Site 1",
+  "content": "Welcome to json site 1.",
+  "links": [
+    "http://wikiscrapper.test/site2",
+    "http://wikiscrapper.test/site3"
+  ]
+}
